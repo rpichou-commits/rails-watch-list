@@ -3,6 +3,7 @@
 <%= simple_form_for @list do |f| %>
   <%= f.input :name %>
   <%= f.submit "Create list" %>
+  <%= f.input :photo, as: :file %>
 <% end %>
 
 <%= link_to "Back to all lists", lists_path %>
