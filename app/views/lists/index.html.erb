@@ -3,6 +3,9 @@
 <ul>
   <% @lists.each do |list| %>
     <li>
+      <% if list.photo.attached? %>
+        <%= cl_image_tag list.photo.key, height: 200, width: 300, crop: :fill %>
+      <% end %>
       <%= link_to list.name, list_path(list) %>
     </li>
   <% end %>
